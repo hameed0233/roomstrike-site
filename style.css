@@ -23,11 +23,14 @@ body {
   font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Geeza Pro", "Noto Naskh Arabic", sans-serif;
 }
 main { max-width: 680px; margin: 0 auto; padding: 40px 16px 64px; }
-h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+h1 { font-size: min(30px, 8.3vw); line-height: 1.2; margin: 0 0 4px; }
 h2 { font-size: 19px; margin: 32px 0 8px; }
 p, li { margin: 0 0 12px; }
 ul { padding-inline-start: 22px; }
 a { color: var(--link); }
 .meta { color: var(--muted); margin-bottom: 28px; }
-nav { display: flex; gap: 18px; flex-wrap: wrap; padding-bottom: 16px; margin-bottom: 24px; border-bottom: 1px solid var(--line); }
+nav { display: flex; gap: 6px 18px; flex-wrap: wrap; }
 nav a { text-decoration: none; font-weight: 600; }
+.languages { gap: 4px 14px; margin: 12px 0 24px; padding-bottom: 16px; border-bottom: 1px solid var(--line); font-size: 15px; }
+.languages a { font-weight: 400; }
+.languages span { color: var(--muted); }
